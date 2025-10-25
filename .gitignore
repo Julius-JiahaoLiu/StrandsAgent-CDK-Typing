@@ -1,0 +1,4 @@
+.vscode/
+*.py
+*.wsd
+__pycache__/
